@@ -1,0 +1,15 @@
+{
+  "name": "selenium-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Selenium WebDriver E2E tests for wdvwai-seleniumOnNextJS",
+  "scripts": {
+    "test:e2e": "mocha --timeout 30000 \"tests/**/*.spec.js\""
+  },
+  "devDependencies": {
+    "chai": "^4.4.1",
+    "chromedriver": "^140.0.2",
+    "mocha": "^10.6.0",
+    "selenium-webdriver": "^4.21.0"
+  }
+}
